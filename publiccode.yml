@@ -1,0 +1,54 @@
+publiccodeYmlVersion: "0.8"
+name: Robot Framework Test Summary GitHub Action
+url: https://github.com/minvws/action-robotframework-summary
+softwareType: addon
+developmentStatus: stable
+
+platforms:
+  - linux
+
+categories:
+  - test-management
+  - it-development
+
+organisation:
+  uri: https://github.com/minvws
+  name: Ministerie van Volksgezondheid, Welzijn en Sport
+
+description:
+  en:
+    localisedName: Robot Framework Test Summary GitHub Action
+    shortDescription: >-
+      GitHub Action that publishes Robot Framework test results as a GitHub
+      Actions job summary.
+    longDescription: |
+      This GitHub Action parses the output.xml results file of Robot Framework
+      tests into a Markdown summary and adds it to the GitHub Actions job
+      summary. The summary contains a count of the tests (total, passed and
+      failed) and a table of all tests with their test suite and individual
+      result. Optionally, the version numbers of tested components are included,
+      read from the /version.json of a list of endpoints, with support for basic
+      authentication.
+    features:
+      - Parses Robot Framework output.xml results
+      - Adds a test count and per-test result table to the job summary
+      - Optionally lists component versions from /version.json endpoints
+      - Supports basic authentication on the version endpoints
+
+legal:
+  license: EUPL-1.2
+  mainCopyrightOwner: Ministerie van Volksgezondheid, Welzijn en Sport
+
+maintenance:
+  type: internal
+  contacts:
+    - name: Ministerie van Volksgezondheid, Welzijn en Sport
+
+localisation:
+  localisationReady: false
+  availableLanguages:
+    - en
+
+dependsOn:
+  proprietary:
+    - name: GitHub Actions
